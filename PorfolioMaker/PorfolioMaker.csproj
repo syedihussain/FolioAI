@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+	<Product>FolioAI</Product>
+	<Authors>Syed Usman Hussain</Authors>
+	<Company>Syed Usman Hussain</Company>
+	<Copyright>© 2026 Syed Usman Hussain. All rights reserved.</Copyright>
+	<Version>1.0.0</Version>
+	<Description>Turn your PDF resume into an AI-generated portfolio website.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4314.35" />
+    <PackageReference Include="PdfPig" Version="0.1.16" />
+  </ItemGroup>
+
+</Project>

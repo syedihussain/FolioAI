@@ -1,0 +1,9 @@
+# Secrets (API key yahan hai)
+Secrets.cs
+
+# Visual Studio aur build files
+.vs/
+bin/
+obj/
+*.user
+*.suo
